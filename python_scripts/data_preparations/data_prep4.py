@@ -1,0 +1,62 @@
+import pandas as pd
+import numpy as np
+from sklearn.preprocessing import MinMaxScaler
+import os
+import warnings
+from tqdm import tqdm
+import gc
+warnings.filterwarnings('ignore')
+
+data_directory = '/home/dirk/Documents/GitHub/data'
+os.chdir(data_directory)
+
+
+df = pd.read_csv("GKX_large_caps_clean_with_sicdummy.csv")
+df["DATE"] = pd.to_datetime(df["DATE"])
+df_market_predictors = pd.read_csv('PredictorData2022.csv')
+characteristics = ['invest', 'pricedelay', 'lev', 'pchsale_pchrect', 'ear', 'pctacc', 'indmom', 'age', 'nincr', 'mom12m', 'chtx', 'rd_mve', 'rd_sale', 'maxret', 'mve_ia', 'cash', 'std_dolvol', 'pchcapx_ia', 'cfp', 'pchgm_pchsale', 'acc', 'salerec', 'std_turn', 'mvel1', 'roavol', 'beta', 'cfp_ia', 'ill', 'baspread', 'rsup', 'mom1m', 'convind', 'pchcurrat', 'aeavol', 'bm_ia', 'ms', 'tang', 'lgr', 'secured', 'zerotrade', 'realestate', 'rd', 'cashdebt', 'chcsho', 'cinvest', 'gma', 'grcapx', 'roaq', 'herf', 'bm', 'pchdepr', 'quick', 'chpmia', 'dy', 'operprof', 'pchsale_pchinvt', 'salecash', 'chinv', 'sin', 'betasq', 'mom6m', 'roeq', 'pchsaleinv', 'mom36m', 'divo', 'retvol', 'chatoia', 'pchsale_pchxsga', 'saleinv', 'chmom', 'tb', 'dolvol', 'egr', 'depr', 'securedind', 'turn', 'pchquick', 'stdcf', 'sp', 'ep', 'cashpr', 'orgcap', 'divi', 'grltnoa', 'stdacc', 'currat', 'absacc', 'roic', 'sgr', 'agr', 'ps', 'hire', 'idiovol', 'chempia']
+macro_vars = ['dp_sp', 'ep_sp', 'bm_sp', 'ntis', 'tbl', 'tms', 'dfy', 'svar']
+
+
+stdt = 195703
+nddt = 201612
+df_market_predictors = df_market_predictors[(df_market_predictors['yyyymm']>=stdt)&(df_market_predictors['yyyymm']<=nddt)].reset_index(drop=True)
+# construct predictor
+ma_predictors = ['dp_sp','ep_sp','bm_sp','ntis','tbl','tms','dfy','svar']
+df_market_predictors['Index'] = df_market_predictors['Index'].str.replace(',','').astype('float64')
+df_market_predictors['dp_sp'] = df_market_predictors['D12']/df_market_predictors['Index']
+df_market_predictors['ep_sp'] = df_market_predictors['E12']/df_market_predictors['Index']
+df_market_predictors.rename({'b/m':'bm_sp'},axis=1,inplace=True)
+df_market_predictors['tms'] = df_market_predictors['lty']-df_market_predictors['tbl']
+df_market_predictors['dfy'] = df_market_predictors['BAA']-df_market_predictors['AAA']
+df_market_predictors = df_market_predictors[['yyyymm']+ma_predictors]
+df_market_predictors['yyyymm'] = pd.to_datetime(df_market_predictors['yyyymm'],format='%Y%m')+pd.offsets.MonthEnd(0)
+df_market_predictors.rename({"yyyymm": "DATE"}, axis=1 ,inplace=True)
+print(df[['DATE','invest', 'pricedelay', 'lev', 'pchsale_pchrect', 'ear', 'pctacc', 'indmom', 'age', 'nincr', 'mom12m', 'chtx', 'rd_mve', 'rd_sale', 'maxret', 'mve_ia', 'cash', 'std_dolvol', 'pchcapx_ia', 'cfp', 'pchgm_pchsale', 'acc', 'salerec', 'std_turn', 'mvel1', 'roavol', 'beta', 'cfp_ia', 'ill', 'baspread', 'rsup', 'mom1m', 'convind', 'pchcurrat', 'aeavol', 'bm_ia', 'ms', 'tang', 'lgr', 'secured', 'zerotrade', 'realestate', 'rd', 'cashdebt', 'chcsho', 'cinvest', 'gma', 'grcapx', 'roaq', 'herf', 'bm', 'pchdepr', 'quick', 'chpmia', 'dy', 'operprof', 'pchsale_pchinvt', 'salecash', 'chinv', 'sin', 'betasq', 'mom6m', 'roeq', 'pchsaleinv', 'mom36m', 'divo', 'retvol', 'chatoia', 'pchsale_pchxsga', 'saleinv', 'chmom', 'tb', 'dolvol', 'egr', 'depr', 'securedind', 'turn', 'pchquick', 'stdcf', 'sp', 'ep', 'cashpr', 'orgcap', 'divi', 'grltnoa', 'stdacc', 'currat', 'absacc', 'roic', 'sgr', 'agr', 'ps', 'hire', 'idiovol', 'chempia']
+].head())
+print(df[['DATE','invest', 'pricedelay', 'lev', 'pchsale_pchrect', 'ear', 'pctacc', 'indmom', 'age', 'nincr', 'mom12m', 'chtx', 'rd_mve', 'rd_sale', 'maxret', 'mve_ia', 'cash', 'std_dolvol', 'pchcapx_ia', 'cfp', 'pchgm_pchsale', 'acc', 'salerec', 'std_turn', 'mvel1', 'roavol', 'beta', 'cfp_ia', 'ill', 'baspread', 'rsup', 'mom1m', 'convind', 'pchcurrat', 'aeavol', 'bm_ia', 'ms', 'tang', 'lgr', 'secured', 'zerotrade', 'realestate', 'rd', 'cashdebt', 'chcsho', 'cinvest', 'gma', 'grcapx', 'roaq', 'herf', 'bm', 'pchdepr', 'quick', 'chpmia', 'dy', 'operprof', 'pchsale_pchinvt', 'salecash', 'chinv', 'sin', 'betasq', 'mom6m', 'roeq', 'pchsaleinv', 'mom36m', 'divo', 'retvol', 'chatoia', 'pchsale_pchxsga', 'saleinv', 'chmom', 'tb', 'dolvol', 'egr', 'depr', 'securedind', 'turn', 'pchquick', 'stdcf', 'sp', 'ep', 'cashpr', 'orgcap', 'divi', 'grltnoa', 'stdacc', 'currat', 'absacc', 'roic', 'sgr', 'agr', 'ps', 'hire', 'idiovol', 'chempia']
+].tail())
+print(df_market_predictors.head())
+print(df_market_predictors.tail())
+
+merged_df = pd.merge(df, df_market_predictors, on='DATE', how='left')
+del df
+del df_market_predictors
+gc.collect()
+for comp_char in tqdm(characteristics):
+    for macro_var in macro_vars:
+        merged_df[f'{comp_char}_{macro_var}'] = merged_df[comp_char] * merged_df[macro_var]
+
+
+print(merged_df.head())
+print(merged_df.columns.tolist())
+print(merged_df.tail())
+
+cutoff1 = np.datetime64('1975-01-31')
+cutoff2 = np.datetime64('1987-01-31')
+
+
+merged_df[merged_df["DATE"] < cutoff1].to_csv("train.csv", index=False)
+merged_df[(merged_df['DATE'] < cutoff2) & (merged_df['DATE'] >= cutoff1)].to_csv("validate.csv", index=False)
+merged_df[merged_df["DATE"] >= cutoff2].to_csv("text.csv", index=False)
+# merged_df.to_csv("final.csv", index=False)

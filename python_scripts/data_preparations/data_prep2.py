@@ -1,0 +1,125 @@
+import numpy as np
+import pandas as pd
+
+import os
+from pprint import pprint
+data_directory = '/home/dirk/Documents/GitHub/data'
+os.chdir(data_directory)
+
+company_data = pd.read_csv("GKX_20201231.csv")
+print(company_data.head())
+# pprint(company_data.columns.tolist())
+print(company_data.shape)
+df = company_data[['permno', 'DATE', 'RET', 'mom1m']]
+
+string1 = "sin divo divi stdcf stdacc pchcurrat realestate pchsale_pchrect pchquick cinvest pchsale_pchxsga pchgm_pchsale rsup aeavol tb chatoia chpmia chtx pchsaleinv pchsale_pchinvt ear chempia pchcapx_ia tang pchdepr secured salecash absacc pctacc gma grltnoa cfp_ia acc std_dolvol cash currat grcapx roeq roavol salerec pricedelay hire herf quick ms mve_ia sic2 roic roaq sgr rd_sale cfp egr saleinv bm_ia operprof lev invest chinv cashdebt lgr bm orgcap dy zerotrade ps cashpr betasq beta depr rd convind age ill baspread idiovol securedind chcsho ep mom36m mom6m std_turn rd_mve nincr agr turn sp dolvol retvol indmom maxret chmom mom12m mvel1 mom1m"
+list_of_characteristics = string1.split()
+
+join_columns = ['permno',
+ 'DATE',]
+to_predict = ['RET']
+columns = ['permno',
+ 'DATE',
+ 'mvel1',
+ 'RET',
+ 'prc',
+ 'SHROUT',
+ 'beta',
+ 'betasq',
+ 'chmom',
+ 'dolvol',
+ 'idiovol',
+ 'indmom',
+ 'mom1m',
+ 'mom6m',
+ 'mom12m',
+ 'mom36m',
+ 'mve0',
+ 'pricedelay',
+ 'turn',
+ 'absacc',
+ 'acc',
+ 'age',
+ 'agr',
+ 'cashdebt',
+ 'cashpr',
+ 'cfp',
+ 'cfp_ia',
+ 'chatoia',
+ 'chcsho',
+ 'chempia',
+ 'chinv',
+ 'chpmia',
+ 'convind',
+ 'currat',
+ 'depr',
+ 'divi',
+ 'divo',
+ 'dy',
+ 'egr',
+ 'ep',
+ 'gma',
+ 'grcapx',
+ 'grltnoa',
+ 'herf',
+ 'hire',
+ 'invest',
+ 'lev',
+ 'lgr',
+ 'mve_ia',
+ 'operprof',
+ 'orgcap',
+ 'pchcapx_ia',
+ 'pchcurrat',
+ 'pchdepr',
+ 'pchgm_pchsale',
+ 'pchquick',
+ 'pchsale_pchinvt',
+ 'pchsale_pchrect',
+ 'pchsale_pchxsga',
+ 'pchsaleinv',
+ 'pctacc',
+ 'ps',
+ 'quick',
+ 'rd',
+ 'rd_mve',
+ 'rd_sale',
+ 'realestate',
+ 'roic',
+ 'salecash',
+ 'saleinv',
+ 'salerec',
+ 'secured',
+ 'securedind',
+ 'sgr',
+ 'sin',
+ 'sp',
+ 'tang',
+ 'tb',
+ 'aeavol',
+ 'cash',
+ 'chtx',
+ 'cinvest',
+ 'ear',
+ 'nincr',
+ 'roaq',
+ 'roavol',
+ 'roeq',
+ 'rsup',
+ 'stdacc',
+ 'stdcf',
+ 'ms',
+ 'baspread',
+ 'ill',
+ 'maxret',
+ 'retvol',
+ 'std_dolvol',
+ 'std_turn',
+ 'zerotrade',
+ 'sic2',
+ 'bm',
+ 'bm_ia']
+
+print(set(columns) - set(list_of_characteristics))
+
+print(set(list_of_characteristics) - set(columns))
