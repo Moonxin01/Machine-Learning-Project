@@ -11,7 +11,7 @@ data_directory = '/home/dirk/Documents/GitHub/data'
 os.chdir(data_directory)
 
 
-df = pd.read_csv("GKX_large_caps_clean.csv")
+df = pd.read_csv("GKX_500_large_caps_clean.csv")
 df_market_predictors = pd.read_csv('PredictorData2022.csv')
 
 characteristics = list(set(df.columns).difference({'permno', 'DATE', 'sic2', 'RET'}))
@@ -36,7 +36,7 @@ def get_sic_dummies(df: pd.DataFrame):
 df = get_sic_dummies(fill_na(df))
 print(df.head())
 print(df.columns.tolist())
-df.to_csv("GKX_large_caps_clean_with_sicdummy.csv", index=False)
+df.to_csv("GKX_500_large_caps_clean_with_sicdummy.csv", index=False)
 
 stdt = 195703
 nddt = 201612

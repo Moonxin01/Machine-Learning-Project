@@ -1,3 +1,5 @@
+import datetime
+
 import pandas as pd
 import numpy as np
 from sklearn.preprocessing import MinMaxScaler
@@ -11,7 +13,7 @@ data_directory = '/home/dirk/Documents/GitHub/data'
 os.chdir(data_directory)
 
 
-df = pd.read_csv("GKX_large_caps_clean_with_sicdummy.csv")
+df = pd.read_csv("GKX_500_large_caps_clean_with_sicdummy.csv")
 df["DATE"] = pd.to_datetime(df["DATE"])
 df_market_predictors = pd.read_csv('PredictorData2022.csv')
 characteristics = ['invest', 'pricedelay', 'lev', 'pchsale_pchrect', 'ear', 'pctacc', 'indmom', 'age', 'nincr', 'mom12m', 'chtx', 'rd_mve', 'rd_sale', 'maxret', 'mve_ia', 'cash', 'std_dolvol', 'pchcapx_ia', 'cfp', 'pchgm_pchsale', 'acc', 'salerec', 'std_turn', 'mvel1', 'roavol', 'beta', 'cfp_ia', 'ill', 'baspread', 'rsup', 'mom1m', 'convind', 'pchcurrat', 'aeavol', 'bm_ia', 'ms', 'tang', 'lgr', 'secured', 'zerotrade', 'realestate', 'rd', 'cashdebt', 'chcsho', 'cinvest', 'gma', 'grcapx', 'roaq', 'herf', 'bm', 'pchdepr', 'quick', 'chpmia', 'dy', 'operprof', 'pchsale_pchinvt', 'salecash', 'chinv', 'sin', 'betasq', 'mom6m', 'roeq', 'pchsaleinv', 'mom36m', 'divo', 'retvol', 'chatoia', 'pchsale_pchxsga', 'saleinv', 'chmom', 'tb', 'dolvol', 'egr', 'depr', 'securedind', 'turn', 'pchquick', 'stdcf', 'sp', 'ep', 'cashpr', 'orgcap', 'divi', 'grltnoa', 'stdacc', 'currat', 'absacc', 'roic', 'sgr', 'agr', 'ps', 'hire', 'idiovol', 'chempia']
@@ -52,11 +54,22 @@ print(merged_df.head())
 print(merged_df.columns.tolist())
 print(merged_df.tail())
 
+start = np.datetime64('1957-03-31')
 cutoff1 = np.datetime64('1975-01-31')
 cutoff2 = np.datetime64('1987-01-31')
 
+print(date:= datetime.datetime.now())
+# merged_df[merged_df["DATE"] < cutoff1].to_csv("train_500.csv", index=False)
+print(timespend1 := datetime.datetime.now() - date)
+merged_df[(merged_df["DATE"] < cutoff1) & (merged_df["DATE"] > start)].to_pickle("train_500.pkl")
+print(timespend2 := datetime.datetime.now() - timespend1 - date)
+# merged_df[(merged_df['DATE'] < cutoff2) & (merged_df['DATE'] >= cutoff1)].to_csv("validate_500.csv", index=False)
+print(timespend3 := datetime.datetime.now() - timespend1 - timespend2 - date)
+merged_df[(merged_df['DATE'] < cutoff2) & (merged_df['DATE'] >= cutoff1)].to_pickle("validate_500.pkl")
+print(timespend4 := datetime.datetime.now() - timespend1 - timespend2 - timespend3 - date)
+# merged_df[merged_df["DATE"] >= cutoff2].to_csv("test_500.csv", index=False)
+print(timespend5 := datetime.datetime.now() - timespend1 - timespend2 -timespend3 - timespend4 - date)
+merged_df[merged_df["DATE"] >= cutoff2].to_pickle("test_500.pkl")
+print(timespend6 := datetime.datetime.now() - timespend1 - timespend2 - timespend3 - timespend4 - timespend5 - date)
 
-merged_df[merged_df["DATE"] < cutoff1].to_csv("train.csv", index=False)
-merged_df[(merged_df['DATE'] < cutoff2) & (merged_df['DATE'] >= cutoff1)].to_csv("validate.csv", index=False)
-merged_df[merged_df["DATE"] >= cutoff2].to_csv("text.csv", index=False)
 # merged_df.to_csv("final.csv", index=False)
