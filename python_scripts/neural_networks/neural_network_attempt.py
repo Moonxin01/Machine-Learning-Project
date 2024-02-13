@@ -32,9 +32,6 @@ device = ("cuda" if torch.cuda.is_available()
           if torch.backends.mps.is_available()
           else "cpu")
 print(device)
-train_df = pd.read_pickle("train_500.pkl")
-validate_df = pd.read_pickle("validate_500.pkl")
-test_df = pd.read_pickle("test_500.pkl")
 
 
 def x_variables(df:pd.DataFrame):
@@ -45,9 +42,7 @@ def X_Y_split(df:pd.DataFrame):
     return df.drop(["RET"], axis=1), df.RET
 
 
-train_x, train_y = X_Y_split(x_variables(train_df))
-validate_x, validate_y = X_Y_split(x_variables(validate_df))
-test_x, test_y = X_Y_split(x_variables(test_df))
+
 
 class NN1(nn.Module):
     def __init__(self):
@@ -127,3 +122,32 @@ class NN5(nn.Module):
         x = F.relu(self.fc5(x))
         x = self.fc6(x)
         return x
+
+#data
+train_df = pd.read_pickle("train_500.pkl")
+validate_df = pd.read_pickle("validate_500.pkl")
+test_df = pd.read_pickle("test_500.pkl")
+# train_x, train_y = X_Y_split(x_variables(train_df))
+# validate_x, validate_y = X_Y_split(x_variables(validate_df))
+# test_x, test_y = X_Y_split(x_variables(test_df))
+
+#parameters
+input_size = 919
+num_classes = 1
+learning_rate = 0.001
+batch_size = 10_000
+number_of_epochs = 100
+
+#initiate model
+neural_instance = NN4().to(device=device)
+
+# loss and opti
+criterion = nn.MSELoss()
+optimizer = optim.Adam(neural_instance.parameters(), lr=learning_rate)
+
+
+
+for epoch in range(number_of_epochs):
+    for batch_id, (data, target) in enumerate(DataLoader(dataset=train_df, batch_size=batch_size)):
+        print(data, target)
+        quit()

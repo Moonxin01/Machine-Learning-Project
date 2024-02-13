@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6a252f0-1281-4e19-8b76-7caee47a4c34" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/python_scripts/neural_networks/attempt2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/create_big_cap_set.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/data_preparations/create_big_cap_set.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep3.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep4.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/neural_network_attempt.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/neural_networks/neural_network_attempt.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +38,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Python.attempt2.executor": "Run",
     "Python.create_big_cap_set.executor": "Run",
     "Python.data_prep1.executor": "Run",
     "Python.data_prep2.executor": "Run",
@@ -61,6 +61,28 @@
     </key>
   </component>
   <component name="RunManager" selected="Python.neural_network_attempt">
+    <configuration name="attempt2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/neural_networks" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/neural_networks/attempt2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="create_big_cap_set" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
       <option name="ENV_FILES" value="" />
@@ -127,28 +149,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="data_prep5" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/data_preparations" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/data_preparations/data_prep5.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="neural_network_attempt" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
       <option name="ENV_FILES" value="" />
@@ -174,10 +174,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.neural_network_attempt" />
+        <item itemvalue="Python.attempt2" />
         <item itemvalue="Python.data_prep4" />
         <item itemvalue="Python.data_prep3" />
         <item itemvalue="Python.create_big_cap_set" />
-        <item itemvalue="Python.data_prep5" />
       </list>
     </recent_temporary>
   </component>
