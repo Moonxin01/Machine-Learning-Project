@@ -1,20 +1,22 @@
 import os
 
+import numpy as np
 import pandas as pd
 import torch
 import torch.nn as nn
 import torch.optim as optim
 import torch.nn.functional as F
+from sklearn.metrics import r2_score
 from torch.utils.data import DataLoader
 import torchvision.datasets as datasets
 import torchvision.transforms as transforms
-from torch.utils.data import Dataset
+from torch.utils.data import Dataset, TensorDataset
 
 
 class CustomDataset(Dataset):
     def __init__(self, X, Y):
-        self.x_data=torch.FloatTensor(X.values)
-        self.y_data=torch.FloatTensor(Y.values.reshape(-1,1))
+        self.x_data=torch.tensor(X.values)
+        self.y_data=torch.tensor(Y.values.reshape(-1,1))
     def __len__(self):
         return len(self.x_data)
     def __getitem__(self,idx):
@@ -123,6 +125,49 @@ class NN5(nn.Module):
         x = self.fc6(x)
         return x
 
+class NN6(nn.Module):
+    def __init__(self):
+        super(NN6, self).__init__()
+        self.fc1 = nn.Linear(919, 64)
+        self.fc2 = nn.Linear(64, 32)
+        self.fc3 = nn.Linear(32, 16)
+        self.fc4 = nn.Linear(16, 8)
+        self.fc5 = nn.Linear(8, 4)
+        self.fc6 = nn.Linear(4, 2)
+        self.fc7 = nn.Linear(2, 1)
+
+
+    def forward(self, x):
+        x = F.relu(self.fc1(x))
+        x = F.relu(self.fc2(x))
+        x = F.relu(self.fc3(x))
+        x = F.relu(self.fc4(x))
+        x = F.relu(self.fc5(x))
+        x = F.relu(self.fc6(x))
+        x =self.fc7(x)
+        return x
+
+
+class NNT(nn.Module):
+    def __init__(self):
+        super(NNT, self).__init__()
+        self.fc1 = nn.Linear(919, 32)
+        self.fc2 = nn.Linear(32, 32)
+        self.fc3 = nn.Linear(32, 32)
+        self.fc4 = nn.Linear(32, 32)
+        self.fc5 = nn.Linear(32, 16)
+        self.fc6 = nn.Linear(16, 1)
+
+    def forward(self, x):
+        x = F.relu(self.fc1(x))
+        x = F.relu(self.fc2(x))
+        x = F.relu(self.fc3(x))
+        x = F.relu(self.fc4(x))
+        x = F.relu(self.fc5(x))
+        x = self.fc6(x)
+        return x
+
+
 #data
 train_df = pd.read_pickle("train_500.pkl")
 validate_df = pd.read_pickle("validate_500.pkl")
@@ -139,15 +184,71 @@ batch_size = 10_000
 number_of_epochs = 100
 
 #initiate model
-neural_instance = NN4().to(device=device)
+
+
+
+modified_train_df = train_df.drop(["DATE", "permno"], axis=1)
+target = modified_train_df["RET"].astype("float32")
+features = modified_train_df.drop("RET", axis=1).astype("float32")
+
+# print(len(target))
+# print(len(features))
+# print(target)
+# print(features)
+
+
+# missing_values = features.isnull().sum().tolist()
+# print("Missing values:\n", missing_values)
+# print(sum(missing_values))
+
+
+train = CustomDataset(features, target)
+# train = TensorDataset(features, target)
+train_loader = DataLoader(train, batch_size=batch_size)
+
+
+def train(optimizer, criterion, neural_instance):
+    for epoch in range(number_of_epochs):
+        for batch_id, (data, target) in enumerate(train_loader):
+            data = data.to(device=device)
+            target = target.to(device=device)
+            scores = neural_instance(data)
+            loss = criterion(scores, target)
+            loss.backward()
+            optimizer.step()
+
+
+def check_accuracy(loader, model, device=device):
+    model.eval()
+
+    predictions = []
+    real_values = []
+
+    with torch.no_grad():
+        for batch in loader:
+            x_data, y_data = batch
+            x_data = x_data.to(device)
+            y_data = y_data.to(device)
+
+            pred = model(x_data).cpu().detach().numpy().reshape(-1)
+            real = y_data.cpu().numpy().reshape(-1)
+
+            predictions.append(pred)
+            real_values.append(real)
+
+    predictions = np.concatenate(predictions)
+    real_values = np.concatenate(real_values)
+
+    ros = 1 - ((predictions - real_values) ** 2).mean() / (real_values ** 2).mean()
+    r_squared = r2_score(real_values, predictions)
+    return ros, r_squared, predictions
 
 # loss and opti
-criterion = nn.MSELoss()
-optimizer = optim.Adam(neural_instance.parameters(), lr=learning_rate)
-
-
-
-for epoch in range(number_of_epochs):
-    for batch_id, (data, target) in enumerate(DataLoader(dataset=train_df, batch_size=batch_size)):
-        print(data, target)
-        quit()
+criterion = nn.MSELoss(reduction="mean")
+for model in [NN1().to(device=device), NN2().to(device=device), NN3().to(device=device), NN4().to(device=device), NN5().to(device=device), NN6().to(device=device), NNT().to(device=device)]:
+    optimizer = optim.Adam(model.parameters(), lr=learning_rate)
+    train(optimizer=optimizer, criterion=criterion, neural_instance=model)
+    ros, r2, pred =check_accuracy(train_loader, model)
+    print(ros)
+    print(r2)
+    print(pred)
