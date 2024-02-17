@@ -10,8 +10,8 @@ warnings.filterwarnings('ignore')
 data_directory = '/home/dirk/Documents/GitHub/data'
 os.chdir(data_directory)
 
-
-df = pd.read_csv("final.csv")
+df = pd.read_pickle("1000/train_big_1000.pkl")
+# df = df.astype(float)
 print(df.columns.tolist())
-print(df.head())
+print(df.head().to_string())
 print(df.tail())

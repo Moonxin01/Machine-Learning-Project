@@ -25,7 +25,8 @@ print(company_data.dtypes)
 # filtered_df = merged_df[(merged_df['prc'] >= 5) & (merged_df['MCAP'] < merged_df['SHROUT'] * merged_df['prc'])]
 company_data["MCAP"] = company_data["SHROUT"] * company_data["prc"]
 sorted_comp_data = company_data.sort_values(by=["DATE", "MCAP"], ascending=[True, False])
-sorted_comp_data = sorted_comp_data.groupby("DATE").head(500)
+top = sorted_comp_data.groupby("DATE").head(1000)
+bottom = sorted_comp_data.groupby("DATE").tail(1000)
 # print(filtered_df.head())
 # print(filtered_df.columns.tolist())
 # filtered_df.to_csv("GKX_large_caps.csv", index=False)
@@ -35,7 +36,14 @@ sorted_comp_data = sorted_comp_data.groupby("DATE").head(500)
 
 print(sorted_comp_data.head())
 print(sorted_comp_data.columns.tolist())
-sorted_comp_data.to_csv("GKX_500_large_caps.csv", index=False)
-sorted_comp_data.drop(["prc", "SHROUT", "MCAP", "mve0"], axis=1, inplace=True)
-sorted_comp_data.to_csv("GKX_500_large_caps_clean.csv", index=False)
+print(list(sorted_comp_data.dtypes))
+top.to_pickle("GKX_1000_large_caps.pkl")
+bottom.to_pickle("GKX_1000_small_caps.pkl")
+
+top.drop(["prc", "SHROUT", "MCAP", "mve0"], axis=1, inplace=True)
+bottom.drop(["prc", "SHROUT", "MCAP", "mve0"], axis=1, inplace=True)
+
+top.to_pickle("GKX_1000_large_caps_clean.pkl")
+bottom.to_pickle("GKX_1000_small_caps_clean.pkl")
+
 print(sorted_comp_data.tail())
