@@ -5,20 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6a252f0-1281-4e19-8b76-7caee47a4c34" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/cs_notebooks/GKX_2020_RFS_Code_20Yr_Top-2.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/data/data1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/GLM.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/elastic net.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/neural_net.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/ols.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/ols3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/olsh3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pcr.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cs_notebooks/data_collection_top_bottom_1000.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python_scripts/neural_networks/NN2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/python_scripts/neural_networks/get_importance.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/neural_network_attempt.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/neural_networks/neural_network_attempt.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/data/data1.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/tmrobased/data/data1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,44 +37,47 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "Python.GLM.executor": "Run",
-    "Python.attempt2.executor": "Run",
-    "Python.create_big_cap_set.executor": "Run",
-    "Python.data1.executor": "Run",
-    "Python.data_prep1.executor": "Run",
-    "Python.data_prep2.executor": "Run",
-    "Python.data_prep3.executor": "Run",
-    "Python.data_prep4.executor": "Run",
-    "Python.data_prep5.executor": "Run",
-    "Python.data_test1.executor": "Run",
-    "Python.elastic net.executor": "Run",
-    "Python.group_lasso.executor": "Run",
-    "Python.market_cap_20th.executor": "Run",
-    "Python.neural_net.executor": "Run",
-    "Python.neural_network_attempt.executor": "Run",
-    "Python.ols3.executor": "Run",
-    "Python.olsh3.executor": "Run",
-    "Python.pcr.executor": "Run",
-    "Python.pls.executor": "Run",
-    "Python.reg1.executor": "Run",
-    "Python.test_data_similar.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "Dirk",
-    "last_opened_file_path": "/home/dirk/Documents/GitHub/Project-3-Machine-Learning-in-Empirical-Asset-Pricing/cs_notebooks",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;Python.GLM.executor&quot;: &quot;Run&quot;,
+    &quot;Python.NN2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.attempt2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.create_big_cap_set.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_prep1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_prep2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_prep3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_prep4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_prep5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_test1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.elastic net.executor&quot;: &quot;Run&quot;,
+    &quot;Python.get_importance.executor&quot;: &quot;Run&quot;,
+    &quot;Python.group_lasso.executor&quot;: &quot;Run&quot;,
+    &quot;Python.market_cap_20th.executor&quot;: &quot;Run&quot;,
+    &quot;Python.neural_net.executor&quot;: &quot;Run&quot;,
+    &quot;Python.neural_network_attempt.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ols3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.olsh3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pcr.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pls.executor&quot;: &quot;Run&quot;,
+    &quot;Python.reg1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_data_similar.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Dirk&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/dirk/Documents/GitHub/Project-3-Machine-Learning-in-Empirical-Asset-Pricing/cs_notebooks&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/cs_notebooks" />
+      <recent name="$PROJECT_DIR$/python_scripts/neural_networks" />
       <recent name="$PROJECT_DIR$/Data" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.neural_net">
+  <component name="RunManager" selected="Python.NN2">
     <configuration name="GLM" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
       <option name="ENV_FILES" value="" />
@@ -106,7 +100,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="elastic net" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="NN2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -115,11 +109,55 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/neural_networks" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions/elastic net.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/neural_networks/NN2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="data1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/tmrobased/data" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/tmrobased/data/data1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="get_importance" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/neural_networks" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/neural_networks/get_importance.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -150,57 +188,13 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="pcr" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pcr.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="pls" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="Project-3-Machine-Learning-in-Empirical-Asset-Pricing" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pls.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.NN2" />
+        <item itemvalue="Python.get_importance" />
+        <item itemvalue="Python.data1" />
         <item itemvalue="Python.neural_net" />
         <item itemvalue="Python.GLM" />
-        <item itemvalue="Python.elastic net" />
-        <item itemvalue="Python.pcr" />
-        <item itemvalue="Python.pls" />
       </list>
     </recent_temporary>
   </component>

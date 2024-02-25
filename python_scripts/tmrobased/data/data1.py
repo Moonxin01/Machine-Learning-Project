@@ -23,7 +23,7 @@ def convert_csv_to_pkl(new_file_name:str, old_file_name:str=None, df:pd.DataFram
         df.to_pickle(new_file_name + ".pkl")
 
 
-def select_daterange(start:int, end:int, df):
+def select_daterange(start:int, end:int, df:pd.DataFrame):
     data_ch = df
     data_ch = data_ch[(data_ch['DATE'] >= start) & (data_ch['DATE'] <= end)].reset_index(drop=True)
     data_ch['DATE'] = pd.to_datetime(data_ch['DATE'], format='%Y%m%d') + pd.offsets.MonthEnd(0)
@@ -37,8 +37,8 @@ def characteristics(df:pd.DataFrame) -> List:
 
 
 
-# stdt, nddt = 19570101, 20161231
-stdt, nddt = 20010101, 20201231
+stdt, nddt = 19570101, 20161231
+# stdt, nddt = 20010101, 20201231
 
 
 
@@ -55,30 +55,32 @@ stdt, nddt = 20010101, 20201231
 # print(data_ch_pkl1.head())
 
 #dataset selection
-data_ch = pd.read_pickle("GKX_20010101_20201231.pkl")
+# data_ch = pd.read_pickle("GKX_20010101_20201231.pkl")
 # data_ch = pd.read_pickle("GKX_19570101_20161231.pkl")
-print(data_ch.head())
-print(data_ch.isnull().sum())
-data_ch_top = data_ch.sort_values('mvel1',ascending=False).groupby('DATE').head(1000).reset_index(drop=True)
+data_ch =  pd.read_pickle("GKX_20201231.pkl")
+# print(data_ch.head())
+# print(data_ch.tail())
+# data_ch.to_pickle("GKX_20201231.pkl")
+data_ch = select_daterange(start=stdt, end=nddt, df=data_ch)
+print("cut of data before 1957 and after 2016")
+# data_ch_top = data_ch.sort_values('mvel1',ascending=False).groupby('DATE').head(1000).reset_index(drop=True)
 data_ch_bot = data_ch.sort_values('mvel1',ascending=False).groupby('DATE').tail(1000).reset_index(drop=True)
-
+print("split to top and bottom")
 characteristics = characteristics(data_ch)
 # for ch in tqdm(characteristics):
 #      data_ch[ch] = data_ch.groupby('DATE')[ch].transform(lambda x: x.fillna(x.median()))
-for ch in tqdm(characteristics):
-     data_ch_top[ch] = data_ch_top.groupby('DATE')[ch].transform(lambda x: x.fillna(x.median()))
+# for ch in tqdm(characteristics):
+#      data_ch_top[ch] = data_ch_top.groupby('DATE')[ch].transform(lambda x: x.fillna(x.median()))
 for ch in tqdm(characteristics):
      data_ch_bot[ch] = data_ch_bot.groupby('DATE')[ch].transform(lambda x: x.fillna(x.median()))
-print(data_ch_top.head())
-print(data_ch_top.isnull().sum())
-
-for ch in tqdm(characteristics):
-    data_ch_top[ch] = data_ch_top[ch].fillna(0)
+print("transformed missing values with median")
+# for ch in tqdm(characteristics):
+#     data_ch_top[ch] = data_ch_top[ch].fillna(0)
 for ch in tqdm(characteristics):
     data_ch_bot[ch] = data_ch_bot[ch].fillna(0)
-print(data_ch.isnull().sum())
-print(data_ch.columns[data_ch.isnull().sum() != 0])
-
+# print(data_ch.isnull().sum())
+# print(data_ch.columns[data_ch.isnull().sum() != 0])
+print("filled 0 values")
 # get dummies for SIC code
 def get_sic_dummies(data_ch):
     sic_dummies = pd.get_dummies(data_ch['sic2'].fillna(999).astype(int),prefix='sic').drop('sic_999',axis=1)
@@ -87,10 +89,10 @@ def get_sic_dummies(data_ch):
     return data_ch_d
 
 # data_ch_full = get_sic_dummies(data_ch=data_ch)
-data_ch_top = get_sic_dummies(data_ch=data_ch_top)
+# data_ch_top = get_sic_dummies(data_ch=data_ch_top)
 data_ch_bot = get_sic_dummies(data_ch=data_ch_bot)
 
-
+print("filled_sig_dummies")
 
 data_ma = pd.read_csv('PredictorData2022.csv')
 data_ma = data_ma[(data_ma['yyyymm']>=stdt//100)&(data_ma['yyyymm']<=nddt//100)].reset_index(drop=True)
@@ -105,8 +107,8 @@ data_ma['tms'] = data_ma['lty']-data_ma['tbl']
 data_ma['dfy'] = data_ma['BAA']-data_ma['AAA']
 data_ma = data_ma[['yyyymm']+ma_predictors]
 data_ma['yyyymm'] = pd.to_datetime(data_ma['yyyymm'],format='%Y%m')+pd.offsets.MonthEnd(0)
-print(data_ma.head())
-
+# print(data_ma.head())
+print("did marcro data")
 from sklearn.preprocessing import MinMaxScaler
 
 def interactions(data_ch, data_ma, characteristics, ma_predictors, minmax=True):
@@ -130,10 +132,10 @@ def interactions(data_ch, data_ma, characteristics, ma_predictors, minmax=True):
     return X, y
 
 
-#stdt_vld = np.datetime64('1975-01-31')
-#stdt_tst = np.datetime64('1987-01-31')
-stdt_vld = np.datetime64('2009-01-31')
-stdt_tst = np.datetime64('2015-01-31')
+stdt_vld = np.datetime64('1975-01-31')
+stdt_tst = np.datetime64('1987-01-31')
+# stdt_vld = np.datetime64('2009-01-31')
+# stdt_tst = np.datetime64('2015-01-31')
 
 def trn_vld_tst(data):
 
@@ -153,14 +155,14 @@ def trn_vld_tst(data):
         y_vld,
         y_tst
     )
-
-X_trn, X_vld, X_tst, y_trn, y_vld, y_tst = trn_vld_tst(data_ch_top)
-X_trn.to_pickle("top/x_train.pkl")
-X_vld.to_pickle("top/x_validate.pkl")
-X_tst.to_pickle("top/x_test.pkl")
-y_trn.to_pickle("top/y_train.pkl")
-y_vld.to_pickle("top/y_validate.pkl")
-y_tst.to_pickle("top/y_test.pkl")
+#
+# X_trn, X_vld, X_tst, y_trn, y_vld, y_tst = trn_vld_tst(data_ch_top)
+# X_trn.to_pickle("top/x_train.pkl")
+# X_vld.to_pickle("top/x_validate.pkl")
+# X_tst.to_pickle("top/x_test.pkl")
+# y_trn.to_pickle("top/y_train.pkl")
+# y_vld.to_pickle("top/y_validate.pkl")
+# y_tst.to_pickle("top/y_test.pkl")
 
 X_trn, X_vld, X_tst, y_trn, y_vld, y_tst = trn_vld_tst(data_ch_bot)
 X_trn.to_pickle("bottom/x_train.pkl")
