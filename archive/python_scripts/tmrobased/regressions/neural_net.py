@@ -1,21 +1,15 @@
 import random
 import tensorflow as tf
-from tensorflow import keras
 from keras.models import Sequential
 from keras.layers import Input, Dense, BatchNormalization
 from keras.regularizers import L1L2
 from keras.optimizers import Adam
 import os
-import warnings
 
 import numpy as np
 import pandas as pd
-from group_lasso import GroupLasso
-from numpy.linalg import svd
-from tqdm import tqdm
 
-from python_scripts.tmrobased.regressions.utils import val_fun, evaluate, grad_mse, grad_huber, prox
-
+from archive.python_scripts.tmrobased.regressions.utils import val_fun, evaluate
 
 data_directory = '/home/dirk/Documents/GitHub/data/replication'
 os.chdir(data_directory)

@@ -1,6 +1,6 @@
 import os
 import pandas as pd
-from python_scripts.tmrobased.regressions.utils import val_fun, evaluate
+from archive.python_scripts.tmrobased.regressions.utils import val_fun, evaluate
 from sklearn.cross_decomposition import PLSRegression
 
 data_directory = '/home/dirk/Documents/GitHub/data/replication'

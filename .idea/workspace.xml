@@ -5,8 +5,40 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c6a252f0-1281-4e19-8b76-7caee47a4c34" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/NN2.py" beforeDir="false" afterPath="$PROJECT_DIR$/python_scripts/neural_networks/NN2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/python_scripts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/data/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyGit Project/ML_in_Asset_Pricing.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/archive/MyGit Project/ML_in_Asset_Pricing.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/create_big_cap_set.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/create_big_cap_set.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep1.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep2.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep3.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep4.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_prep5.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/data_test1.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/data_test1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/market_cap_20th.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/market_cap_20th.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/data_preparations/test_data_similar.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/data_preparations/test_data_similar.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/.ipynb_checkpoints/NeuralNetwork-checkpoint.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/.ipynb_checkpoints/NeuralNetwork-checkpoint.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/NN2.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/NN2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/attempt 3.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/attempt 3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/attempt2.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/attempt2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/copy1.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/copy1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/get_importance.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/get_importance.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/neural_networks/neural_network_attempt.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/neural_networks/neural_network_attempt.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/data/data1.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/data/data1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/GLM.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/GLM.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/elastic net.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/elastic net.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/neural_net.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/neural_net.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/ols.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/ols.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/ols3.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/ols3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/olsh3.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/olsh3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pcr.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/pcr.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/pls.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/pls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python_scripts/tmrobased/regressions/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/archive/python_scripts/tmrobased/regressions/utils.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,44 +66,49 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
-    &quot;Python.GLM.executor&quot;: &quot;Run&quot;,
-    &quot;Python.NN2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.attempt2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.create_big_cap_set.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_prep1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_prep2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_prep3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_prep4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_prep5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.data_test1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.elastic net.executor&quot;: &quot;Run&quot;,
-    &quot;Python.get_importance.executor&quot;: &quot;Run&quot;,
-    &quot;Python.group_lasso.executor&quot;: &quot;Run&quot;,
-    &quot;Python.market_cap_20th.executor&quot;: &quot;Run&quot;,
-    &quot;Python.neural_net.executor&quot;: &quot;Run&quot;,
-    &quot;Python.neural_network_attempt.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ols3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.olsh3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.pcr.executor&quot;: &quot;Run&quot;,
-    &quot;Python.pls.executor&quot;: &quot;Run&quot;,
-    &quot;Python.reg1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.test_data_similar.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Dirk&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/dirk/Documents/GitHub/Project-3-Machine-Learning-in-Empirical-Asset-Pricing/cs_notebooks&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Python.GLM.executor": "Run",
+    "Python.NN2.executor": "Run",
+    "Python.attempt2.executor": "Run",
+    "Python.create_big_cap_set.executor": "Run",
+    "Python.data1.executor": "Run",
+    "Python.data_prep1.executor": "Run",
+    "Python.data_prep2.executor": "Run",
+    "Python.data_prep3.executor": "Run",
+    "Python.data_prep4.executor": "Run",
+    "Python.data_prep5.executor": "Run",
+    "Python.data_test1.executor": "Run",
+    "Python.elastic net.executor": "Run",
+    "Python.get_importance.executor": "Run",
+    "Python.group_lasso.executor": "Run",
+    "Python.market_cap_20th.executor": "Run",
+    "Python.neural_net.executor": "Run",
+    "Python.neural_network_attempt.executor": "Run",
+    "Python.ols3.executor": "Run",
+    "Python.olsh3.executor": "Run",
+    "Python.pcr.executor": "Run",
+    "Python.pls.executor": "Run",
+    "Python.reg1.executor": "Run",
+    "Python.test_data_similar.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "Dirk",
+    "last_opened_file_path": "/home/dirk/Documents/GitHub/Project-3-Machine-Learning-in-Empirical-Asset-Pricing/final_versions_of_scripts",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/final_versions_of_scripts" />
       <recent name="$PROJECT_DIR$/cs_notebooks" />
       <recent name="$PROJECT_DIR$/python_scripts/neural_networks" />
       <recent name="$PROJECT_DIR$/Data" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/archive" />
+      <recent name="$PROJECT_DIR$/final_versions_of_scripts" />
     </key>
   </component>
   <component name="RunManager" selected="Python.NN2">
@@ -198,7 +235,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-5a2391486177-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.13763.11" />
+        <option value="bundled-python-sdk-d68999036c7f-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.14475.56" />
       </set>
     </attachedChunks>
   </component>
@@ -217,7 +254,7 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/python_scripts/data_preparations/data_prep2.py</url>
+          <url>file://$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep2.py</url>
           <line>11</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
@@ -227,12 +264,12 @@
           <option name="timeStamp" value="14" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/python_scripts/data_preparations/data_prep4.py</url>
+          <url>file://$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep4.py</url>
           <line>73</line>
           <option name="timeStamp" value="17" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/python_scripts/data_preparations/data_prep4.py</url>
+          <url>file://$PROJECT_DIR$/archive/python_scripts/data_preparations/data_prep4.py</url>
           <line>72</line>
           <option name="timeStamp" value="18" />
         </line-breakpoint>

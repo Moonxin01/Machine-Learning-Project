@@ -4,9 +4,8 @@ import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression, HuberRegressor
 from sklearn.decomposition import PCA
-from sklearn.preprocessing import StandardScaler
 
-from python_scripts.tmrobased.regressions.utils import val_fun, evaluate
+from archive.python_scripts.tmrobased.regressions.utils import val_fun, evaluate
 
 data_directory = '/home/dirk/Documents/GitHub/data/replication'
 os.chdir(data_directory)

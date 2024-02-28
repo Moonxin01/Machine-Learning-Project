@@ -1,6 +1,6 @@
 import os
 import pandas as pd
-from python_scripts.tmrobased.regressions.utils import evaluate
+from archive.python_scripts.tmrobased.regressions.utils import evaluate
 from sklearn.linear_model import LinearRegression
 
 data_directory = '/home/dirk/Documents/GitHub/data/replication'

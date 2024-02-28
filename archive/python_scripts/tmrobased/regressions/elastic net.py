@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from numpy.linalg import svd
 
-from python_scripts.tmrobased.regressions.utils import val_fun, evaluate, grad_mse, grad_huber, prox
+from archive.python_scripts.tmrobased.regressions.utils import val_fun, evaluate, grad_mse, grad_huber, prox
 
 
 data_directory = '/home/dirk/Documents/GitHub/data/replication'
