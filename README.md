@@ -56,7 +56,7 @@ For any questions or suggestions, please open an issue in the GitHub repository 
 I would like to thank all my team members from my EUR-team in our ML project!
 
 ## Resources
+The methodologies and analyses presented in this project are inspired by and based upon the principles discussed in the following reference:
 
-Gu, Kelly & Xiu (2020), **Empirical Asset Pricing via Machine Learning**.  
-https://academic.oup.com/rfs/article/33/5/2223/5758276
-
+- Gu, Kelly & Xiu (2020), **Empirical Asset Pricing via Machine Learning**.   https://academic.oup.com/rfs/article/33/5/2223/5758276
+- Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani. *An Introduction to Statistical Learning with Applications in Python*. 2nd ed. Springer, 2023, New York, NY.
