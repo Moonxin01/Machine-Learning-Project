@@ -23,7 +23,7 @@ To run the notebook in your local environment, follow these steps:
 2. Ensure you have Python installed, preferably via Anaconda to manage packages and virtual environments.
 3. Install the required libraries:
 4. Launch Jupyter Notebook or JupyterLab
-5. Navigate to the `02_PLS_&_PCR_top_1000-3.ipynb` notebook and open it.
+5. Navigate to the `02_PLS_&_PCR_top_1000.ipynb` notebook and open it.
 
 ## Usage
 
