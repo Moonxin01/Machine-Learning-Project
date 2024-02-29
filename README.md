@@ -15,7 +15,7 @@ In the study conducted by Gu, Kelly, and Liu, the application of Principal Compo
 
 These methods efficiently reduced the dimensionality of the predictor set to a few linear combinations of predictors, demonstrating promising enhancements in predictive accuracy. For both models, $K$ is a hyperparameter that can be determined adaptively from the validation sample.
 
-However, our analysis on a subsample spanning from 1996 to 2016 (21 years) revealed less favorable outcomes. In this subset, we observed out-of-sample R2 values of 0.00\% for PLS and 0.09\% for PCR. These figures indicate a limited ability of our models to explain the variance in unseen data.
+However, my analysis on a subsample spanning from 1996 to 2016 (21 years) revealed less favorable outcomes. In this subset, we observed out-of-sample R2 values of 0.00\% for PLS and 0.09\% for PCR. These figures indicate a limited ability of our models to explain the variance in unseen data.
 
 Several factors may contribute to these discrepancies. Differences in data characteristics, such as distributional shifts or varying levels of noise, could influence model performance. Additionally, variations in modeling techniques, parameter tuning, and sample size between our analysis and the study by Gu, Kelly, and Liu may also play a significant role.
 
