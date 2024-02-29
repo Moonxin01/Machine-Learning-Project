@@ -20,9 +20,28 @@ The notebook demonstrates how to apply PCR and PLS techniques for dimensionality
 To run the notebook in your local environment, follow these steps:
 
 1. Clone this repository:
+2. Ensure you have Python installed, preferably via Anaconda to manage packages and virtual environments.
+3. Install the required libraries:
+4. Launch Jupyter Notebook or JupyterLab
+5. Navigate to the `02_PLS_&_PCR_top_1000-3.ipynb` notebook and open it.
 
+## Usage
 
+The notebook is divided into sections for easy navigation:
+- Introduction to PCR and PLS
+- Data Preparation and Standardization
+- Implementation of the `PCRegressor` Class
+- Model Fitting and Predictions
+- Results and Discussion
 
+Follow the instructions and code cells in the notebook to replicate the analysis or apply the techniques to your dataset.
+
+## Contact
+
+For any questions or suggestions, please open an issue in the GitHub repository or contact me directly at 597963mr@eur.nl
+
+## Acknowledgments
+- Thank you to all the contributors and users of the `sklearn` library for providing the essential tools for this analysis i also would like all my teammember from the EUR in this ML Project!
 
 ## Resources
 
