@@ -53,7 +53,7 @@ Follow the instructions and code cells in the notebook to replicate the analysis
 For any questions or suggestions, please open an issue in the GitHub repository or contact me directly at 597963mr@eur.nl
 
 ## Acknowledgments
-- Thank you to all the contributors and users of the `sklearn` library for providing the essential tools for this analysis i also would like all my teammember from the EUR in this ML Project!
+I would like to thank all my team members from my EUR-team in our ML project!
 
 ## Resources
 
