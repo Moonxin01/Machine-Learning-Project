@@ -1,6 +1,6 @@
 # Principal Component Regression (PCR) and Partial Least Squares (PLS) Analysis
 
-This repository contains a Jupyter notebook (`02_PLS_&_PCR_top_1000-3.ipynb`) that showcases the implementation and comparison of two powerful dimensionality reduction techniques: Principal Component Regression (PCR) and Partial Least Squares (PLS). The focus is on analyzing the top 1000 observations from a high-dimensional dataset to predict outcomes effectively.
+This repository contains a Jupyter notebook (`02_PLS_&_PCR_top_1000.ipynb`) that showcases the implementation and comparison of two powerful dimensionality reduction techniques: Principal Component Regression (PCR) and Partial Least Squares (PLS). The focus is on analyzing the top 1000 observations from a high-dimensional dataset to predict outcomes effectively.
 
 ## Description
 
