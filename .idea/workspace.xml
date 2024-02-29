@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="0a260d93-afd1-4965-81c6-b29c4cb263ff" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Documentary/Project 3_ Machine Learning in Empirical Asset Pricing (version 1) - plan of action.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Light GBM (Top).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Light GBM with graphs (Bottom).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Light GBM with graphs (Top).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest + Light GBM (Bottom).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest + Light GBM (Top).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest with variable importance (Bottom).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest with variable importance (Top).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest with variable importance graphs (Bottom).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cs_notebooks/Random Forest with variable importance graphs (Top).ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="2d3WbvE9QZn0VCLj0P7P3HPY2aU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "Cynthia"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-d68999036c7f-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.14475.56" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0a260d93-afd1-4965-81c6-b29c4cb263ff" name="Changes" comment="" />
+      <created>1709237317118</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1709237317118</updated>
+    </task>
+    <servers />
+  </component>
+</project>
